@@ -9,7 +9,7 @@ You have a few servers and a `docker-compose.yml`. Swarm feels thin and Kubernet
   <a href="https://gubernator-org.github.io/gubernator/"><b>Documentation</b></a> &nbsp;·&nbsp;
   <a href="https://github.com/gubernator-org/gubernator/releases"><b>Releases</b></a> &nbsp;·&nbsp;
   <a href="https://hub.docker.com/r/cloudresources/gubernator"><b>Docker Hub</b></a> &nbsp;·&nbsp;
-  <a href="https://github.com/gubernator-org/gubernator/blob/main/manual-gubernator-v3.2.6.md"><b>Manual en español</b></a>
+  <a href="https://github.com/gubernator-org/gubernator/blob/main/manual-gubernator-v5.9.md"><b>Manual en español</b></a>
 </p>
 
 <img src="https://raw.githubusercontent.com/gubernator-org/gubernator/main/docs/images/v4.1.5/cluster-topology.png" alt="Cluster topology in the dashboard: ingress routes on the left, stacks in the middle, and the containers running on each host on the right" width="100%">
